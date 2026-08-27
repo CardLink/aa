@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Asakeev A.A.</title>
   <meta property="og:title" content="Асакеев Айдар Асылбекович">
-<meta property="og:description" content="Капитан милиции">
+  <meta property="og:description" content="Капитан милиции">
   <meta property="og:image" content="https://cardlink.github.io/aa/photo.jpeg">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -156,36 +156,36 @@
     }
 
     .main-btn {
-    position: relative;
-    z-index: 2;
-    display: block;
-    width: 80%;
-    margin: 0 auto 18px;
-    padding: 18px;  
-    border-radius: 22px;
-    text-decoration: none;
-    color: #fff;
-    background: linear-gradient(180deg, #111111, #1f1f1f);
-    font-size: 17px;
-    font-weight: 800;
-    text-align: center;
-    box-shadow: 0 12px 24px rgba(0,0,0,0.14);
-    transition: transform 0.2s ease;
-}
+      position: relative;
+      z-index: 2;
+      display: block;
+      width: 100%;
+      margin: 0 auto 18px;
+      padding: 18px;  
+      border-radius: 22px;
+      text-decoration: none;
+      color: #fff;
+      background: linear-gradient(180deg, #111111, #1f1f1f);
+      font-size: 17px;
+      font-weight: 800;
+      text-align: center;
+      box-shadow: 0 12px 24px rgba(0,0,0,0.14);
+      transition: transform 0.2s ease;
+    }
 
     .main-btn:hover {
       transform: translateY(-2px);  
     }
 
     .actions {
-  position: relative;
-  z-index: 2;
-  display: grid;
-  grid-template-columns: repeat(2, 120px);
-  justify-content: center;
-  gap: 12px;
-  margin-bottom: 18px;
-}
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
 
     .action {
       min-height: 98px;
@@ -226,19 +226,6 @@
       color: #202020;
     }
 
-    .insta {
-      position: relative;
-      z-index: 2;
-      display: inline-block;
-      margin-top: 2px;
-      color: #1f1f1f;
-      text-decoration: none;
-      font-size: 16px;
-      font-weight: 700;
-      border-bottom: 1px solid rgba(0,0,0,0.16);
-      padding-bottom: 4px;
-    }
-
     .qr {
       position: relative;
       z-index: 2;
@@ -256,17 +243,16 @@
     }
 
     .footer {
-    position: relative;
-    z-index: 2;
-    width: 100%;
-    margin: 18px auto 0;
-    text-align: center;
-    color: #8a8a8a;
-    font-size: 12px;
-    font-weight: 600;
-    line-height: 1.5;
-    white-space: nowrap;
-}
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      margin: 18px auto 0;
+      text-align: center;
+      color: #8a8a8a;
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 1.5;
+    }
 
     @media (max-width: 480px) {
       .card {
@@ -285,18 +271,13 @@
       }
 
       h1 {
-        font-size: 34px;
+        font-size: 32px;
       }
 
       .photo-wrap {
         width: 144px;
         height: 144px;
       }
-
-      .actions {
-  grid-template-columns: repeat(3, 1fr);
-  gap: 10px;
-}
     }
   </style>
 </head>
@@ -357,15 +338,16 @@
         </svg>
         <div class="label">Написать</div>
       </a>
-
+    </div>
 
     <div class="qr" id="qr">
       <img src="" id="qrImg" alt="QR-код">
     </div>
 
     <div class="footer">
-    Быстрый доступ к контактам
-</div>
+      Быстрый доступ к контактам
+    </div>
+  </div>
 
   <script>
     function sharePage() {
