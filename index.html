@@ -156,24 +156,25 @@
     }
 
     .main-btn {
-      position: relative;
-      z-index: 2;
-      display: block;
-      width: 100%;
-      padding: 18px;
-      margin-bottom: 18px;
-      border-radius: 22px;
-      text-decoration: none;
-      color: #fff;
-      background: linear-gradient(180deg, #111111, #1f1f1f);
-      font-size: 17px;
-      font-weight: 800;
-      box-shadow: 0 12px 24px rgba(0,0,0,0.14);
-      transition: transform 0.2s ease;
-    }
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: 80%;
+    margin: 0 auto 18px;
+    padding: 18px;  
+    border-radius: 22px;
+    text-decoration: none;
+    color: #fff;
+    background: linear-gradient(180deg, #111111, #1f1f1f);
+    font-size: 17px;
+    font-weight: 800;
+    text-align: center;
+    box-shadow: 0 12px 24px rgba(0,0,0,0.14);
+    transition: transform 0.2s ease;
+}
 
     .main-btn:hover {
-      transform: translateY(-2px);
+      transform: translateY(-2px);  
     }
 
     .actions {
@@ -257,13 +258,14 @@
     .footer {
     position: relative;
     z-index: 2;
-    margin: 18px auto 0;
     width: 100%;
+    margin: 18px auto 0;
     text-align: center;
     color: #8a8a8a;
     font-size: 12px;
     font-weight: 600;
     line-height: 1.5;
+    white-space: nowrap;
 }
 
     @media (max-width: 480px) {
@@ -363,7 +365,7 @@
 
     <div class="footer">
     Быстрый доступ к контактам
-  </div>
+</div>
 
   <script>
     function sharePage() {
